@@ -1,0 +1,350 @@
+@import url('https://fonts.cdnfonts.com/css/neue-haas-grotesk-display-pro');
+@import url('https://fonts.cdnfonts.com/css/crimson-text');
+
+.app {
+  font-family: 'Neue Haas Grotesk Display Pro', sans-serif;
+  background: #e8e6dc;
+  color: #83106a;
+  padding-bottom: 2em;
+  min-height: 100vh;
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.logo a {
+  color: #83106a;
+  text-decoration: none;
+}
+
+.logo a:hover {
+  opacity: 0.7;
+}
+
+
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+
+.social-link {
+  padding: 10px;
+  font-family: 'Crimson Text', serif;
+  color: #83106a;
+  text-decoration: none;
+}
+
+.social-link:hover {
+  opacity: 0.7;
+}
+
+/* Main Content */
+.main {
+  width: 75%;
+  margin-left: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Intro Section */
+.intro-section {
+  width: 100%;
+  text-align: left;
+  padding: 2em 0;
+}
+
+.intro {
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+
+/* About Section */
+.about-section {
+  width: 100%;
+  padding: 2em 0;
+}
+
+.about {
+  font-size: 1.5em;
+  font-weight: normal;
+}
+
+/* Experience Section */
+.experience-section {
+  width: 100%;
+  padding: 2em 0;
+}
+
+.container {
+  width: 100%;
+}
+
+.experience-item {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: 'Crimson Text', serif;
+  font-size: large;
+  margin: 2em 0em;
+}
+
+.duration {
+  width: 20%;
+}
+
+.title {
+  width: 30%;
+}
+
+.description {
+  width: 50%;
+}
+
+.description ul {
+  list-style-type: disc;
+  padding-left: 1.5em;
+}
+
+.description li {
+  margin-bottom: 0.5em;
+}
+
+/* Education Section */
+.education-section {
+  width: 100%;
+  padding: 2em 0;
+}
+
+.education-container {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: 'Crimson Text', serif;
+  font-size: large;
+  margin: 2em 0em;
+}
+
+.education-item {
+  width: 33%;
+}
+
+.education-title {
+  width: 80%;
+  font-weight: bold;
+}
+
+.education-date {
+  margin-bottom: 0.5em;
+}
+
+/* Skills Section */
+.skills-section {
+  width: 100%;
+  padding: 2em 0;
+  margin-top: 5em;
+}
+
+.skills-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.section-title {
+  font-size: 3em;
+  font-weight: bold;
+  width: 50%;
+}
+
+.accordion {
+  width: 50%;
+}
+
+.accordion-item {
+  cursor: pointer;
+  padding: 1em;
+  border-bottom: 1px solid #83106a;
+}
+
+.accordion-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.accordion-content {
+  margin-top: 1em;
+  font-family: 'Crimson Text', serif;
+}
+
+.accordion-content ul {
+  list-style-type: disc;
+  padding-left: 1.5em;
+}
+
+.accordion-content li {
+  margin-bottom: 0.5em;
+}
+
+/* Projects Section */
+.projects-section {
+  width: 100%;
+  padding: 2em 0;
+}
+
+.project-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2em 0;
+}
+
+.project-index {
+  font-size: 2em;
+  font-weight: 600;
+  margin-right: 1em;
+}
+
+.project-title {
+  font-size: 5vmax;
+  font-weight: 600;
+  padding: 0.5em 1em;
+  color: #83106a;
+  text-decoration: none;
+}
+
+.project-title:hover {
+  opacity: 0.7;
+}
+
+.project-content {
+  font-family: 'Crimson Text', serif;
+  max-width: 50%;
+}
+
+/* Contact Section */
+.contact-section {
+  width: 100%;
+  padding: 2em 0;
+}
+
+.footer {
+  font-size: 6vmax;
+  font-weight: 600;
+  padding: 1em;
+  text-align: center;
+}
+
+.footer a {
+  color: #83106a;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  opacity: 0.7;
+}
+
+/* Scrollbar */
+body::-webkit-scrollbar {
+  width: 10px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #ebe6d3;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: #83106a;
+}
+
+a {
+  color: #83106a;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .main {
+    width: 95%;
+    margin: 1em;
+  }
+
+  .top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+
+  .intro {
+    font-size: 1.75rem;
+  }
+
+  .experience-item {
+    flex-direction: column;
+  }
+
+  .duration,
+  .title,
+  .description {
+    width: 100%;
+  }
+
+  .education-container {
+    flex-direction: column;
+  }
+
+  .education-item {
+    width: 100%;
+    margin-bottom: 2em;
+  }
+
+  .skills-container {
+    flex-direction: column;
+  }
+
+  .section-title,
+  .accordion {
+    width: 100%;
+  }
+
+  .project-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .project-title {
+    padding-top: 0;
+    font-size: 3vmax;
+  }
+
+  .project-content {
+    padding: 0.5em;
+    max-width: 100%;
+  }
+
+  .footer {
+    font-size: 4vmax;
+  }
+}
