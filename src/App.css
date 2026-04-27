@@ -9,6 +9,30 @@
   min-height: 100vh;
 }
 
+/* Landing Page */
+.landing {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8e6dc;
+}
+
+.landing-link {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #83106a;
+  text-decoration: none;
+  border: 1px solid #83106a;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+}
+
+.landing-link:hover {
+  background: #83106a;
+  color: #e8e6dc;
+}
+
 /* Top Bar */
 .top-bar {
   display: flex;
